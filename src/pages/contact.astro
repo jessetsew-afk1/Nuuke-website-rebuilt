@@ -25,7 +25,6 @@ const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
         <div><dt class="t-label">Call</dt><dd><a href={site.phoneHref}>{site.phone}</a></dd></div>
         <div><dt class="t-label">Email</dt><dd><a href={`mailto:${site.email}`}>{site.email}</a></dd></div>
         <div><dt class="t-label">Offices</dt><dd class="ct-offices">{site.offices.map((o) => <span>{o.street}<br />{o.locality}, {o.region} {o.postal}</span>)}</dd></div>
-        <div><dt class="t-label">Reviews</dt><dd>{site.reviews.map((r) => <a href={r.href} target="_blank" rel="noopener">{r.name} ↗</a>)}</dd></div>
       </dl>
     </div>
 

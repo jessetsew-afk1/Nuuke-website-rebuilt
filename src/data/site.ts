@@ -16,10 +16,6 @@ export const site = {
     { city: 'Alpharetta, GA', street: '8000 Avalon Blvd', locality: 'Alpharetta', region: 'GA', postal: '30008' },
   ],
   footerLine: 'Good work speaks. Ours doesn’t shut up.',
-  reviews: [
-    { name: 'Bark', href: 'https://www.bark.com/en/us/company/nuuke/wJ9GnR/?show_reviews=true&review_source=share_link' },
-    // Add Clutch / Trustpilot profile links here once they exist.
-  ],
 };
 
 /** Our sister studio for deeper marketing work. */
